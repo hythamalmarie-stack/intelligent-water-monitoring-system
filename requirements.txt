@@ -1,0 +1,9 @@
+# Publication dependencies; the original project did not supply a version lock.
+# Hardware operation must be validated in your target Raspberry Pi environment.
+pyserial>=3.5,<4
+opencv-python>=4.8,<5
+Pillow>=10,<13
+ultralytics>=8.0,<9
+twilio>=9,<10
+djitellopy>=2.5,<3
+python-dotenv>=1,<2
